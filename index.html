@@ -3,30 +3,36 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kuantis — Software con IA que entiende a las personas</title>
-<meta name="description" content="Kuantis diseña automatización y soluciones de IA generativa a partir de cómo trabajan de verdad las personas dentro de tu empresa: del operativo al director." />
-<link rel="canonical" href="https://kuantis.github.io/.dev/" />
+<title>Kuantis | Software a medida con IA para empresas en Colombia</title>
+<meta name="description" content="Software a medida con inteligencia artificial para empresas en Colombia. Automatizamos procesos a partir de cómo trabaja tu equipo, con código propio." />
+<meta name="robots" content="index, follow" />
+<meta name="keywords" content="software a medida, inteligencia artificial, IA generativa, automatización de procesos, desarrollo de software, Colombia, Bucaramanga" />
+<meta name="author" content="Kuantis" />
+<link rel="canonical" href="https://kuantisdev.com/" />
 <meta name="theme-color" content="#08090F" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="es_CO" />
 <meta property="og:site_name" content="Kuantis" />
-<meta property="og:title" content="Kuantis — Software con IA que entiende a las personas" />
-<meta property="og:description" content="Diseñamos automatización y soluciones de IA generativa a partir de cómo trabajan de verdad las personas dentro de tu empresa." />
-<meta property="og:image" content="https://kuantis.github.io/.dev/logo.png" />
-<meta property="og:url" content="https://kuantis.github.io/.dev/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Kuantis — Software con IA que entiende a las personas" />
-<meta name="twitter:description" content="Diseñamos automatización y soluciones de IA generativa a partir de cómo trabajan de verdad las personas dentro de tu empresa." />
-<meta name="twitter:image" content="https://kuantis.github.io/.dev/logo.png" />
+<meta property="og:title" content="Kuantis | Software a medida con IA para empresas en Colombia" />
+<meta property="og:description" content="Software a medida con inteligencia artificial para empresas en Colombia. Automatizamos procesos a partir de cómo trabaja tu equipo." />
+<meta property="og:image:alt" content="Logo de Kuantis" />
+<meta property="og:image" content="https://kuantisdev.com/logo.png" />
+<meta property="og:url" content="https://kuantisdev.com/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kuantis | Software a medida con IA para empresas en Colombia" />
+<meta name="twitter:description" content="Software a medida con inteligencia artificial para empresas en Colombia. Automatizamos procesos a partir de cómo trabaja tu equipo." />
+<meta name="twitter:image" content="https://kuantisdev.com/logo.png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Kuantis",
-  "url": "https://kuantis.github.io/.dev/",
-  "logo": "https://kuantis.github.io/.dev/logo.png",
+  "url": "https://kuantisdev.com/",
+  "logo": "https://kuantisdev.com/logo.png",
   "email": "kuantis.dev@gmail.com",
-  "sameAs": ["https://github.com/Kuantis", "https://www.instagram.com/kuantisdev/"]
+  "description": "Software a medida con inteligencia artificial para empresas en Colombia.",
+  "areaServed": "Colombia",
+  "sameAs": ["https://www.instagram.com/kuantisdev/"]
 }
 </script>
 <link rel="icon" href="logo.png" type="image/png" />
@@ -38,36 +44,36 @@
 <body>
 
 <canvas id="field" aria-hidden="true"></canvas>
-<div class="cursor" aria-hidden="true"><span></span></div>
 
-<header class="nav">
-  <a href="#top" class="nav-logo" aria-label="Kuantis, ir al inicio"><img src="logo.png" alt="" width="52" height="52"></a>
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Kuantis, ir al inicio"><img src="logo.png" alt="" width="44" height="44"></a>
   <nav class="nav-links" aria-label="Principal">
     <a href="#enfoque">Enfoque</a>
+    <a href="#servicios">Servicios</a>
     <a href="#proceso">Proceso</a>
-    <a href="#trabajo">Trabajo</a>
-    <a href="#contacto">Contacto</a>
+    <a href="#trabajo">Trabajos</a>
+    <a href="#preguntas">Preguntas</a>
   </nav>
-  <a class="btn btn-solid nav-cta" href="#contacto">Hablemos</a>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span>Menú</span></button>
+  <div class="nav-end">
+    <a class="btn btn-solid nav-cta" href="mailto:kuantis.dev@gmail.com">Hablemos</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  </div>
 </header>
 
 <div class="menu" id="menu" hidden>
   <a href="#enfoque">Enfoque</a>
+  <a href="#servicios">Servicios</a>
   <a href="#proceso">Proceso</a>
-  <a href="#trabajo">Trabajo</a>
-  <a href="#contacto">Contacto</a>
+  <a href="#trabajo">Trabajos</a>
+  <a href="#preguntas">Preguntas</a>
 </div>
 
 <main id="top">
 
-  <section class="hero">
-    <h1>
-      <span class="line"><span>Antes de automatizar,</span></span>
-      <span class="line"><span><em>entendemos</em> cómo</span></span>
-      <span class="line"><span>trabaja tu gente.</span></span>
-    </h1>
-    <div class="hero-foot">
+  <!-- 1. Portada (oscura, con partículas) -->
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title" class="hero-anim">Antes de automatizar, <em>entendemos</em> cómo trabaja tu gente.</h1>
+    <div class="hero-foot hero-anim">
       <p class="hero-lead">
         Diseñamos procesos con inteligencia artificial generativa partiendo
         de conversaciones reales con quien usa el sistema y con quien
@@ -75,35 +81,66 @@
         adopta, no que tolera.
       </p>
       <div class="hero-actions">
-        <a href="#contacto" class="btn btn-solid">Hablemos de tu proceso</a>
+        <a href="mailto:kuantis.dev@gmail.com" class="btn btn-solid">Hablemos de tu proceso</a>
         <a href="#trabajo" class="btn btn-line">Ver trabajos</a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="enfoque">
-    <h2 class="title" data-split>Cómo pensamos</h2>
-    <div class="principles">
-      <div class="principle">
-        <h3>Automatización adaptativa</h3>
-        <p>Los sistemas que construimos aprenden del contexto de tu operación y se ajustan cuando el proceso cambia, en lugar de romperse.</p>
+  <!-- 2. ¿Te sirve Kuantis? (clara) -->
+  <section class="sec sec-light" id="te-sirve" aria-labelledby="te-sirve-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Autodiagnóstico</span>
+        <h2 class="h2" id="te-sirve-title">¿Te sirve Kuantis?</h2>
       </div>
-      <div class="principle">
-        <h3>IA generativa aplicada</h3>
-        <p>Usamos modelos generativos donde de verdad resuelven un problema: redactar, resumir, decidir, clasificar. No los forzamos donde no aportan.</p>
+      <div class="grid fit-grid">
+        <article class="card reveal"><span class="card-num">01</span><p>Una persona pasa horas copiando información entre sistemas o archivos de Excel.</p></article>
+        <article class="card reveal"><span class="card-num">02</span><p>El conocimiento del negocio está en la cabeza de alguien, no en un sistema.</p></article>
+        <article class="card reveal"><span class="card-num">03</span><p>Se acerca una auditoría y los soportes están repartidos en carpetas y correos.</p></article>
+        <article class="card reveal"><span class="card-num">04</span><p>Tu proceso tiene demasiado criterio humano para un formulario y demasiado volumen para hacerse a mano.</p></article>
+        <article class="card reveal"><span class="card-num">05</span><p>Pagas un software que no se adapta a cómo trabaja tu gente.</p></article>
       </div>
-      <div class="principle">
-        <h3>Entendimiento humano primero</h3>
-        <p>Hablamos con el operativo que ejecuta y con el director que responde por resultados. Diseñamos para ambos, no solo para el dashboard.</p>
+      <p class="fit-note">Si te reconoces en dos o más, hablemos.</p>
+    </div>
+  </section>
+
+  <!-- 3. Cómo pensamos (oscura) -->
+  <section class="sec" id="enfoque" aria-labelledby="enfoque-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Enfoque</span>
+        <h2 class="h2" id="enfoque-title">Cómo pensamos</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card-num">01</span>
+          <h3>Automatización adaptativa</h3>
+          <p>Los sistemas que construimos aprenden del contexto de tu operación y se ajustan cuando el proceso cambia, en lugar de romperse.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">02</span>
+          <h3>IA generativa aplicada</h3>
+          <p>Usamos modelos generativos donde de verdad resuelven un problema: redactar, resumir, decidir, clasificar. No los forzamos donde no aportan.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-num">03</span>
+          <h3>Entendimiento humano primero</h3>
+          <p>Hablamos con el operativo que ejecuta y con el director que responde por resultados. Diseñamos para ambos, no solo para el dashboard.</p>
+        </article>
       </div>
     </div>
+  </section>
 
-    <div class="fit">
-      <div class="fit-copy">
-        <h2 class="fit-title" data-split>Procesos con demasiado criterio humano para un formulario, y demasiado volumen para hacerse a mano.</h2>
-        <p>Si hoy depende de una persona copiando información entre sistemas, probablemente lo podemos rediseñar.</p>
+  <!-- 4. Servicios (clara) -->
+  <section class="sec sec-light" id="servicios" aria-labelledby="servicios-title">
+    <div class="wrap services">
+      <div>
+        <span class="kicker">Servicios</span>
+        <h2 class="h2" id="servicios-title">Procesos con demasiado criterio humano para un formulario, y demasiado volumen para hacerse a mano.</h2>
+        <p class="lead">Si hoy depende de una persona copiando información entre sistemas, probablemente lo podemos rediseñar.</p>
       </div>
-      <ul class="fit-list">
+      <ul class="services-list">
         <li>Atención interna</li>
         <li>Revisión de documentos</li>
         <li>Reportes a dirección</li>
@@ -113,229 +150,273 @@
     </div>
   </section>
 
-  <section class="process" id="proceso">
-    <h2 class="title process-title" data-split>Un proceso de cuatro conversaciones, no de cuatro entregables.</h2>
-    <ol class="steps">
-      <li class="step">
-        <span class="step-num">1 de 4</span>
-        <h3>Escuchamos al final de la cadena</h3>
-        <p>Nos sentamos con quien ejecuta el proceso a diario: qué le toma tiempo, qué repite, qué le frustra del sistema actual.</p>
-      </li>
-      <li class="step">
-        <span class="step-num">2 de 4</span>
-        <h3>Escuchamos a quien decide</h3>
-        <p>Con la dirección definimos qué resultado importa medir y qué riesgo no se puede automatizar sin supervisión.</p>
-      </li>
-      <li class="step">
-        <span class="step-num">3 de 4</span>
-        <h3>Diseñamos y prototipamos</h3>
-        <p>Construimos el flujo con IA generativa y automatización adaptativa, y lo probamos con datos y casos reales de tu operación.</p>
-      </li>
-      <li class="step">
-        <span class="step-num">4 de 4</span>
-        <h3>Entregamos y acompañamos</h3>
-        <p>Documentamos, entrenamos al equipo y dejamos el código en un repositorio propio de la empresa, abierto y auditable.</p>
-      </li>
-    </ol>
+  <!-- 5. Proceso (oscura) -->
+  <section class="sec" id="proceso" aria-labelledby="proceso-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Proceso</span>
+        <h2 class="h2" id="proceso-title">Un proceso de cuatro conversaciones, no de cuatro entregables.</h2>
+      </div>
+      <ol class="steps grid grid-4">
+        <li class="step card reveal">
+          <span class="card-num">1 de 4</span>
+          <h3>Escuchamos al final de la cadena</h3>
+          <p>Nos sentamos con quien ejecuta el proceso a diario: qué le toma tiempo, qué repite, qué le frustra del sistema actual.</p>
+        </li>
+        <li class="step card reveal">
+          <span class="card-num">2 de 4</span>
+          <h3>Escuchamos a quien decide</h3>
+          <p>Con la dirección definimos qué resultado importa medir y qué riesgo no se puede automatizar sin supervisión.</p>
+        </li>
+        <li class="step card reveal">
+          <span class="card-num">3 de 4</span>
+          <h3>Diseñamos y prototipamos</h3>
+          <p>Construimos el flujo con IA generativa y automatización adaptativa, y lo probamos con datos y casos reales de tu operación.</p>
+        </li>
+        <li class="step card reveal">
+          <span class="card-num">4 de 4</span>
+          <h3>Entregamos y acompañamos</h3>
+          <p>Documentamos, entrenamos al equipo y dejamos el código en un repositorio propio de la empresa, abierto y auditable.</p>
+        </li>
+      </ol>
+    </div>
   </section>
 
-  <section class="work" id="trabajo">
-    <div class="mosaic-wrap">
-      <div class="mosaic">
-        <div class="mosaic-grid">
-          <a class="tile" href="#mipelu"><img src="assets/work/mipelu.webp" alt="" width="1400" height="875"><span>mipelu</span></a>
-          <a class="tile tile-pine" href="#cefiro"><b>Inventario<br>Pedidos<br>Crédito</b><span>Céfiro Soft</span></a>
-          <a class="tile" href="#deskflow"><img src="assets/work/deskflow.webp" alt="" width="1400" height="875"><span>DeskFlow</span></a>
-          <a class="tile tile-clay" href="#sst"><b>Documentos<br>Firmas<br>Alertas</b><span>SG-SST</span></a>
-          <a class="tile tile-center" href="#estandartes"><img src="assets/work/estandartes.webp" alt="" width="1400" height="875"><span>Estandartes</span></a>
-          <a class="tile" href="#unwindy"><img src="assets/work/unwindy.webp" alt="" width="1400" height="875"><span>Unwindy</span></a>
-          <a class="tile" href="#asotransito"><img src="assets/work/asotransito.webp" alt="" width="1280" height="800"><span>ASOTRÁNSITO</span></a>
-          <a class="tile tile-iris" href="#fixit"><b>Recepción<br>Mecánico<br>Caja</b><span>FixIt</span></a>
-          <a class="tile tile-next" href="#contacto"><b>Tu proceso<br>puede ser<br>el siguiente</b><span>Hablemos</span></a>
+  <!-- 6. Trabajos (clara) -->
+  <section class="sec sec-light" id="trabajo" aria-labelledby="trabajo-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Trabajos</span>
+        <h2 class="h2" id="trabajo-title">Lo que ya construimos, y para quién.</h2>
+        <p class="lead">Ocho proyectos reales. En cada uno empezamos por el mismo lugar: lo que le dolía a la persona que lo iba a usar.</p>
+      </div>
+
+      <div class="group">
+        <h3 class="group-title">Sistemas para empresas</h3>
+        <p class="group-sub">Sistemas a medida para la operación interna de cada negocio.</p>
+        <div class="grid grid-2">
+
+          <article class="card work-card reveal" id="cefiro">
+            <span class="card-num">01</span>
+            <h3>Céfiro Soft</h3>
+            <p class="sector">Sistema a medida para Céfiro Parfums</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>El inventario en un archivo, los pedidos en otro y el crédito de cada distribuidor en la cabeza de alguien.</dd></div>
+              <div><dt>Solución</dt><dd>Unimos en un solo sistema las esencias e insumos, los pedidos, las compras a proveedores, el crédito a distribuidores y el programa de lealtad, con alertas cuando toca reponer.</dd></div>
+              <div><dt>Resultado</dt><dd>Vender más ya no significa más desorden: cada persona ve lo que necesita, y la dirección ve todo el negocio.</dd></div>
+            </dl>
+            <div class="work-foot"><span class="tag">Sistema privado</span></div>
+          </article>
+
+          <article class="card work-card reveal" id="sst">
+            <span class="card-num">02</span>
+            <h3>SG-SST</h3>
+            <p class="sector">Seguridad y salud en el trabajo</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Se acerca la auditoría y las actas, los exámenes médicos y los soportes están repartidos entre carpetas y correos.</dd></div>
+              <div><dt>Solución</dt><dd>Reunimos los registros del Decreto 1072 y la Resolución 0312 en un solo lugar, con firmas en pantalla, reportes en PDF y una bandeja con todo lo vencido o por vencer.</dd></div>
+              <div><dt>Resultado</dt><dd>Cumplir deja de ser una carrera de última hora.</dd></div>
+            </dl>
+            <div class="work-foot"><span class="tag">Sistema privado</span></div>
+          </article>
+
+          <article class="card work-card reveal" id="fixit">
+            <span class="card-num">03</span>
+            <h3>FixIt</h3>
+            <p class="sector">Recepción, mecánico y caja</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>En un taller, la orden pasa de recepción al mecánico y a caja, y en cada paso algo se pierde.</dd></div>
+              <div><dt>Solución</dt><dd>Conectamos los tres puestos en un solo flujo, que termina con la cuenta de cobro lista en PDF.</dd></div>
+            </dl>
+            <div class="work-foot"><span class="tag">Sistema privado</span></div>
+          </article>
+
+          <article class="card work-card reveal" id="asotransito">
+            <span class="card-num">04</span>
+            <h3>ASOTRÁNSITO AMB</h3>
+            <p class="sector">Directorio de tramitadores</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Encontrar un tramitador de confianza dependía de a quién conocieras.</dd></div>
+              <div><dt>Solución</dt><dd>Propusimos un directorio con búsqueda por ciudad y trámite, y una plataforma para que cada socio administre su perfil.</dd></div>
+            </dl>
+            <div class="work-foot">
+              <span class="tag">Propuesta</span>
+              <a class="work-link" href="https://kuantis.github.io/mockup_V1/mockup1.html" target="_blank" rel="noopener" aria-label="Ver la propuesta de ASOTRÁNSITO AMB">Ver propuesta →</a>
+            </div>
+          </article>
+
         </div>
-        <div class="mosaic-title">
-          <h2>Lo que ya construimos, y <em>para quién.</em></h2>
-          <p>Ocho proyectos reales. En cada uno empezamos por el mismo lugar: lo que le dolía a la persona que lo iba a usar.</p>
+      </div>
+
+      <div class="group">
+        <h3 class="group-title">Productos propios</h3>
+        <p class="group-sub">Apps y sitios que diseñamos y publicamos nosotros mismos.</p>
+        <div class="grid grid-2">
+
+          <article class="card work-card reveal" id="mipelu">
+            <img src="assets/work/mipelu.webp" alt="Vista de la página de mipelu" width="1400" height="875" loading="lazy">
+            <span class="card-num">05</span>
+            <h3>mipelu</h3>
+            <p class="sector">Salud de mascotas con IA</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Tu mascota se enferma y nadie recuerda qué le recetaron la última vez, ni cuándo le toca el próximo control.</dd></div>
+              <div><dt>Solución</dt><dd>mipelu guarda su historia clínica en un solo lugar, te avisa a tiempo y te deja preguntarle a una IA que responde con el historial real de tu mascota.</dd></div>
+              <div><dt>Resultado</dt><dd>Menos angustia, y respuestas justo cuando las necesitas.</dd></div>
+            </dl>
+            <div class="work-foot">
+              <span class="work-note">Producto propio</span>
+              <a class="work-link" href="https://kuantis.github.io/mipelu.home/" target="_blank" rel="noopener" aria-label="Ver el sitio de mipelu">Ver sitio →</a>
+            </div>
+          </article>
+
+          <article class="card work-card reveal" id="deskflow">
+            <img src="assets/work/deskflow.webp" alt="Vista de la página de DeskFlow" width="1400" height="875" loading="lazy">
+            <span class="card-num">06</span>
+            <h3>DeskFlow</h3>
+            <p class="sector">Bienestar en la oficina</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Llegas al final del día con la espalda adolorida, los ojos cansados y sin haber tomado un vaso de agua.</dd></div>
+              <div><dt>Solución</dt><dd>DeskFlow te avisa en el momento justo, según tu horario, para hidratarte, hacer una pausa activa, descansar la vista o levantarte de la silla. Lo registras con un toque, sin crear cuenta.</dd></div>
+              <div><dt>Resultado</dt><dd>Cuidarte deja de depender de tu memoria.</dd></div>
+            </dl>
+            <div class="work-foot">
+              <span class="work-note">Producto propio</span>
+              <span class="work-links">
+                <a class="work-link" href="https://kuantis.github.io/deskflow/es/" target="_blank" rel="noopener" aria-label="Ver el sitio de DeskFlow">Ver sitio →</a>
+                <a class="work-link" href="https://play.google.com/store/apps/details?id=com.Kuantis.deskflow&amp;hl=es_CO" target="_blank" rel="noopener" aria-label="Descargar DeskFlow en Google Play">Google Play →</a>
+              </span>
+            </div>
+          </article>
+
+          <article class="card work-card reveal" id="unwindy">
+            <img src="assets/work/unwindy.webp" alt="Vista de la página de Unwindy" width="1400" height="875" loading="lazy">
+            <span class="card-num">07</span>
+            <h3>Unwindy</h3>
+            <p class="sector">Sueño y descanso</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Duermes ocho horas y aun así te levantas sin energía.</dd></div>
+              <div><dt>Solución</dt><dd>Unwindy calcula la mejor hora para acostarte o despertar según ciclos de sueño de 90 minutos, te ayuda a soltar el día con sonidos y respiración guiada, y deja la alarma lista en tu teléfono.</dd></div>
+              <div><dt>Resultado</dt><dd>Despertar bien deja de ser cuestión de suerte.</dd></div>
+            </dl>
+            <div class="work-foot">
+              <span class="work-note">Producto propio</span>
+              <a class="work-link" href="https://kuantis.github.io/unwindy/" target="_blank" rel="noopener" aria-label="Ver el sitio de Unwindy">Ver sitio →</a>
+            </div>
+          </article>
+
+          <article class="card work-card reveal" id="estandartes">
+            <img src="assets/work/estandartes.webp" alt="Vista del juego Estandartes" width="1400" height="875" loading="lazy">
+            <span class="card-num">08</span>
+            <h3>Estandartes</h3>
+            <p class="sector">Juego de estrategia para Android</p>
+            <dl class="work-facts">
+              <div><dt>Problema</dt><dd>Quieres una partida de estrategia de verdad en el celular, sin depender del internet ni de crear otra cuenta.</dd></div>
+              <div><dt>Solución</dt><dd>Levantas tu aldea con el pulgar, eliges entre Roma, Egipto o los Mongoles, y enfrentas a un rival que explora, se expande y ataca. También puedes retar a alguien por WiFi.</dd></div>
+              <div><dt>Resultado</dt><dd>Abres el juego y ya estás jugando.</dd></div>
+            </dl>
+            <div class="work-foot">
+              <span class="tag">Próximamente en Google Play</span>
+              <a class="work-link" href="https://kuantis.github.io/estandartes/" target="_blank" rel="noopener" aria-label="Ver el sitio de Estandartes">Ver sitio →</a>
+            </div>
+          </article>
+
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="stories">
-
-      <article class="story" id="cefiro" style="--tint:#0F2A22;--ink-soft:#A8C4B7">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>Céfiro Soft</h3><span>Sistema a medida para Céfiro Parfums</span></header>
-            <p class="story-pain">El inventario en un archivo, los pedidos en otro y el crédito de cada distribuidor en la cabeza de alguien.</p>
-            <p class="story-fix">Unimos en un solo sistema las esencias e insumos, los pedidos, las compras a proveedores, el crédito a distribuidores y el programa de lealtad, con alertas cuando toca reponer.</p>
-            <p class="story-value">Vender más ya no significa más desorden: cada persona ve lo que necesita, y la dirección ve todo el negocio.</p>
-            <p class="story-note">Sistema privado, sin enlace público.</p>
-          </div>
-          <figure class="story-media">
-            <div class="ui" data-depth="1">
-              <div class="ui-head">Hoy en Céfiro Soft</div>
-              <div class="ui-row"><span>Esencias</span><i>Reponer</i></div>
-              <div class="ui-row"><span>Pedidos</span><i>En proceso</i></div>
-              <div class="ui-row"><span>Compras a proveedores</span><i>Por recibir</i></div>
-              <div class="ui-row"><span>Crédito a distribuidores</span><i>Al día</i></div>
-              <div class="ui-row"><span>Programa de lealtad</span><i>9 compras, 1 perfume gratis</i></div>
-            </div>
-            <figcaption>Vista ilustrativa</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <article class="story" id="sst" style="--tint:#2A1712;--ink-soft:#D2B4A6">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>SG-SST</h3><span>Seguridad y salud en el trabajo</span></header>
-            <p class="story-pain">Se acerca la auditoría y las actas, los exámenes médicos y los soportes están repartidos entre carpetas y correos.</p>
-            <p class="story-fix">Reunimos los registros del Decreto 1072 y la Resolución 0312 en un solo lugar, con firmas en pantalla, reportes en PDF y una bandeja con todo lo vencido o por vencer.</p>
-            <p class="story-value">Cumplir deja de ser una carrera de última hora.</p>
-            <p class="story-note">Sistema privado, sin enlace público.</p>
-          </div>
-          <figure class="story-media">
-            <div class="ui" data-depth="1">
-              <div class="ui-head">Pendientes</div>
-              <div class="ui-row"><span>Examen médico</span><i class="is-alert">Vencido</i></div>
-              <div class="ui-row"><span>Documento del sistema</span><i>Por vencer</i></div>
-              <div class="ui-row"><span>Acta de capacitación</span><i>Falta firma</i></div>
-              <div class="ui-row"><span>Entrega de EPP</span><i>Falta firma</i></div>
-              <div class="ui-row"><span>Autoevaluación Res. 0312</span><i>Plan de mejora</i></div>
-            </div>
-            <figcaption>Vista ilustrativa</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <article class="story" id="mipelu" style="--tint:#1D1230;--ink-soft:#C6B5E2">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>mipelu</h3><span>Salud de mascotas con IA</span></header>
-            <p class="story-pain">Tu mascota se enferma y nadie recuerda qué le recetaron la última vez, ni cuándo le toca el próximo control.</p>
-            <p class="story-fix">mipelu guarda su historia clínica en un solo lugar, te avisa a tiempo y te deja preguntarle a una IA que responde con el historial real de tu mascota.</p>
-            <p class="story-value">Menos angustia, y respuestas justo cuando las necesitas.</p>
-            <a class="story-link" href="https://kuantis.github.io/mipelu.home/" target="_blank" rel="noopener" aria-label="Ver el sitio de mipelu"><span>Ver sitio</span></a>
-          </div>
-          <figure class="story-media story-shot">
-            <a href="https://kuantis.github.io/mipelu.home/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Ver sitio"><img src="assets/work/mipelu.webp" alt="" width="1400" height="875" loading="lazy"></a>
-            <span class="chip" data-depth="2">Chat con IA que conoce a tu mascota</span>
-          </figure>
-        </div>
-      </article>
-
-      <article class="story" id="deskflow" style="--tint:#08203A;--ink-soft:#A5C4E0">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>DeskFlow</h3><span>Bienestar en la oficina</span></header>
-            <p class="story-pain">Llegas al final del día con la espalda adolorida, los ojos cansados y sin haber tomado un vaso de agua.</p>
-            <p class="story-fix">DeskFlow te avisa en el momento justo, según tu horario, para hidratarte, hacer una pausa activa, descansar la vista o levantarte de la silla. Lo registras con un toque, sin crear cuenta.</p>
-            <p class="story-value">Cuidarte deja de depender de tu memoria.</p>
-            <a class="story-link" href="https://kuantis.github.io/deskflow/es/" target="_blank" rel="noopener" aria-label="Ver el sitio de DeskFlow"><span>Ver sitio</span></a>
-          </div>
-          <figure class="story-media story-shot">
-            <a href="https://kuantis.github.io/deskflow/es/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Ver sitio"><img src="assets/work/deskflow.webp" alt="" width="1400" height="875" loading="lazy"></a>
-            <span class="chip" data-depth="2">Toma agua: 250 ml, ahora</span>
-          </figure>
-        </div>
-      </article>
-
-      <article class="story" id="unwindy" style="--tint:#11123F;--ink-soft:#B4B6E6">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>Unwindy</h3><span>Sueño y descanso</span></header>
-            <p class="story-pain">Duermes ocho horas y aun así te levantas sin energía.</p>
-            <p class="story-fix">Unwindy calcula la mejor hora para acostarte o despertar según ciclos de sueño de 90 minutos, te ayuda a soltar el día con sonidos y respiración guiada, y deja la alarma lista en tu teléfono.</p>
-            <p class="story-value">Despertar bien deja de ser cuestión de suerte.</p>
-            <a class="story-link" href="https://kuantis.github.io/unwindy/" target="_blank" rel="noopener" aria-label="Ver el sitio de Unwindy"><span>Ver sitio</span></a>
-          </div>
-          <figure class="story-media story-shot">
-            <a href="https://kuantis.github.io/unwindy/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Ver sitio"><img src="assets/work/unwindy.webp" alt="" width="1400" height="875" loading="lazy"></a>
-            <span class="chip" data-depth="2">Ciclos de 90 minutos</span>
-          </figure>
-        </div>
-      </article>
-
-      <article class="story" id="estandartes" style="--tint:#2B180A;--ink-soft:#DCC09C">
-        <div class="story-card">
-          <div class="story-copy">
-            <header class="story-head"><h3>Estandartes</h3><span>Juego de estrategia para Android</span></header>
-            <p class="story-pain">Quieres una partida de estrategia de verdad en el celular, sin depender del internet ni de crear otra cuenta.</p>
-            <p class="story-fix">Levantas tu aldea con el pulgar, eliges entre Roma, Egipto o los Mongoles, y enfrentas a un rival que explora, se expande y ataca. También puedes retar a alguien por WiFi.</p>
-            <p class="story-value">Abres el juego y ya estás jugando.</p>
-            <a class="story-link" href="https://kuantis.github.io/estandartes/" target="_blank" rel="noopener" aria-label="Ver el sitio de Estandartes"><span>Ver sitio</span></a>
-          </div>
-          <figure class="story-media story-shot">
-            <a href="https://kuantis.github.io/estandartes/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="Ver sitio"><img src="assets/work/estandartes.webp" alt="" width="1400" height="875" loading="lazy"></a>
-            <span class="chip" data-depth="2">Próximamente en Google Play</span>
-          </figure>
-        </div>
-      </article>
-    </div>
-
-    <div class="more">
-      <h3 class="more-title">Problemas más pequeños, igual de reales.</h3>
-      <ul class="more-list">
-        <li id="asotransito">
-          <h4>ASOTRÁNSITO AMB</h4>
-          <p class="more-pain">Encontrar un tramitador de confianza dependía de a quién conocieras.</p>
-          <p>Propusimos un directorio con búsqueda por ciudad y trámite, y una plataforma para que cada socio administre su perfil.</p>
-          <a class="story-link" href="https://kuantis.github.io/mockup_V1/mockup1.html" target="_blank" rel="noopener" aria-label="Ver la propuesta de ASOTRÁNSITO AMB"><span>Ver propuesta</span></a>
+  <!-- 7. Lo que te llevas (oscura) -->
+  <section class="sec" id="llevas" aria-labelledby="llevas-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Entregables</span>
+        <h2 class="h2" id="llevas-title">Lo que te llevas</h2>
+      </div>
+      <ul class="deliver">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>
+          <span>Código fuente en un repositorio propio de tu empresa, abierto y auditable.</span>
         </li>
-        <li id="fixit">
-          <h4>FixIt</h4>
-          <p class="more-pain">En un taller, la orden pasa de recepción al mecánico y a caja, y en cada paso algo se pierde.</p>
-          <p>Conectamos los tres puestos en un solo flujo, que termina con la cuenta de cobro lista en PDF.</p>
-          <span class="story-note">Sin enlace público</span>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h6"/></svg>
+          <span>Documentación técnica y manual de usuario.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5 M16 11a3 3 0 1 0 0-6"/></svg>
+          <span>Capacitación al equipo.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>Acompañamiento después de la entrega.</span>
         </li>
       </ul>
     </div>
   </section>
 
-  <section class="contact" id="contacto">
-    <div class="contact-inner">
-      <h2 class="contact-title" data-split>Cuéntanos qué proceso te está costando más de la cuenta.</h2>
-      <p class="contact-lead">Respondemos en menos de dos días hábiles, con una lectura honesta de si podemos ayudar.</p>
-
-      <form class="brief" id="brief" action="mailto:kuantis.dev@gmail.com" method="get" enctype="text/plain">
-        <fieldset>
-          <legend>¿Dónde está el problema?</legend>
-          <label class="pick"><input type="radio" name="proceso" value="Atención interna"><span>Atención interna</span></label>
-          <label class="pick"><input type="radio" name="proceso" value="Revisión de documentos"><span>Revisión de documentos</span></label>
-          <label class="pick"><input type="radio" name="proceso" value="Reportes a dirección"><span>Reportes a dirección</span></label>
-          <label class="pick"><input type="radio" name="proceso" value="Clasificación de solicitudes"><span>Clasificación de solicitudes</span></label>
-          <label class="pick"><input type="radio" name="proceso" value="Seguimiento de operaciones"><span>Seguimiento de operaciones</span></label>
-          <label class="pick"><input type="radio" name="proceso" value="Otro proceso"><span>Otro</span></label>
-        </fieldset>
-        <label class="field">
-          <span>¿Qué pasa hoy? Con una frase basta.</span>
-          <textarea name="detalle" rows="2" placeholder="Ejemplo: copiamos los pedidos a mano entre dos sistemas"></textarea>
-        </label>
-        <div class="brief-actions">
-          <button class="btn btn-solid" type="submit">Preparar mi correo</button>
-          <button class="copy" type="button" data-copy="kuantis.dev@gmail.com">kuantis.dev@gmail.com <span class="copy-state" role="status">Copiar</span></button>
-        </div>
-      </form>
-    </div>
-
-    <footer class="footer">
-      <div class="footer-row">
-        <span>© <span id="year">2026</span> Kuantis. Software con IA, hecho con criterio humano.</span>
-        <div class="footer-links">
-          <a href="mailto:kuantis.dev@gmail.com">Correo</a>
-          <a href="https://www.instagram.com/kuantisdev/" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://github.com/Kuantis" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.buymeacoffee.com/kuantis.dev" target="_blank" rel="noopener">Invítanos un café</a>
-        </div>
+  <!-- 9. Preguntas frecuentes (oscura) -->
+  <section class="sec" id="preguntas" aria-labelledby="preguntas-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Preguntas</span>
+        <h2 class="h2" id="preguntas-title">Preguntas frecuentes</h2>
       </div>
-      <div class="wordmark" aria-hidden="true">Kuantis</div>
-    </footer>
+      <div class="faq">
+        <details>
+          <summary>¿Cuánto tiempo toma un proyecto?</summary>
+          <p class="answer">Depende del tamaño del proyecto. Antes de estimar, tenemos una reunión de 10 a 30 minutos con el profesional que lo tomará, y con base en eso evaluamos los tiempos para entregar un producto de calidad. Acompañamos todo el ciclo de vida del software.</p>
+        </details>
+        <details>
+          <summary>¿Trabajan con empresas fuera de Santander?</summary>
+          <p class="answer">Sí. Trabajamos de forma remota y también hacemos visitas fuera de Bucaramanga y su área metropolitana.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa si después quiero cambiar de proveedor?</summary>
+          <p class="answer">El código queda en tu repositorio, documentado.</p>
+        </details>
+      </div>
+    </div>
   </section>
+
 </main>
 
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/vendor/lenis.min.js"></script>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="logo.png" alt="" width="40" height="40">
+        <span>Software con IA, hecho con criterio humano.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="#enfoque">Enfoque</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#trabajo">Trabajos</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+    </div>
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> Kuantis</span>
+      <div class="footer-links">
+        <a href="mailto:kuantis.dev@gmail.com">kuantis.dev@gmail.com</a>
+        <a href="https://www.instagram.com/kuantisdev/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6aa33a7f406bce344a95cd7d/1k26pp0em';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
 <script src="field.js"></script>
 <script src="script.js"></script>
 </body>
