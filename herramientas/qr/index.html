@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de códigos QR gratis | Kuantis</title>
+    <meta name="description" content="Crea un código QR para tu menú, página o WhatsApp y descárgalo en alta calidad. Gratis, sin registro y sin vencimiento." />
+    <link rel="canonical" href="https://kuantisdev.com/herramientas/qr/" />
+    <meta name="theme-color" content="#08090F" />
+    <meta property="og:title" content="Generador de códigos QR gratis | Kuantis" />
+    <meta property="og:description" content="Crea un código QR para tu menú, página o WhatsApp y descárgalo en alta calidad. Gratis, sin registro y sin vencimiento." />
+    <meta property="og:image" content="https://kuantisdev.com/logo.png" />
+    <link rel="icon" href="../../logo.png" type="image/png" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../ventas.css" />
+  </head>
+  <body class="tool-page">
+    <header class="tool-nav">
+      <a href="../../" class="nav-logo" aria-label="Kuantis, ir al inicio"><img src="../../logo.png" alt="" width="44" height="44" /></a>
+      <a class="btn btn-solid" href="../../#cotizar">Cotizar mi página web</a>
+    </header>
+    <main class="sec sec-light">
+      <div class="wrap">
+        <h1 class="h2">Generador de códigos QR</h1>
+        <p class="lead">Pega un enlace y descarga tu código. Se crea en tu equipo: no guardamos lo que escribes.</p>
+        <form class="tool" id="qr-tool">
+          <div>
+            <label class="field"><span>Enlace o texto</span><input name="text" type="text" maxlength="900" placeholder="https://minegocio.com" autocomplete="off" /></label>
+            <label class="field"><span>Color</span><input name="color" type="color" value="#08090f" /></label>
+            <p class="form-state" role="status"></p>
+          </div>
+          <div class="tool-result">
+            <canvas id="qr-canvas" width="280" height="280" role="img" aria-label="Código QR"></canvas>
+            <div class="brief-actions"><button class="btn btn-solid" type="submit" disabled>Descargar imagen</button><button class="btn btn-line" type="button" id="qr-svg" disabled>Descargar para imprenta (SVG)</button></div>
+          </div>
+        </form>
+        <aside class="tool-next">
+          <h2>¿Quieres saber cuántas personas lo escanean?</h2>
+          <p>Con tu cuenta gratis de Kuantis Uno, el QR abre tu página con menú, reservas y chat, y ves cuántas visitas recibe.</p>
+          <a class="btn btn-solid" data-free href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Crear cuenta gratis</a>
+        </aside>
+      </div>
+    </main>
+    <script src="../../config.js"></script>
+    <script src="../../assets/vendor/qrcode.js"></script>
+    <script src="../../ventas.js"></script>
+  </body>
+</html>
