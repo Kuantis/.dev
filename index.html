@@ -172,9 +172,9 @@
           </div>
           <div class="free">
             <article class="free-main reveal">
-              <h3>Tu cuenta gratis, sin fecha de vencimiento</h3>
-              <p>Página de enlaces con tu QR, menú en línea, pedidos, reservas, chat y tarjeta de sellos.</p>
-              <p><strong>Los primeros 14 días pruebas el plan Pro completo.</strong> Después sigues en el plan Gratis, sin cobros automáticos.</p>
+              <h3>Prueba todo Kuantis Uno 14 días</h3>
+              <p>Usas el sistema completo: pedidos, citas, caja, inventario y más. No pedimos tarjeta.</p>
+              <p><strong>Después eliges un plan o te quedas gratis con TriLink,</strong> tu página de enlaces con 3 botones. No vence.</p>
               <a class="btn btn-solid" data-free href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Crear cuenta gratis</a>
             </article>
             <article class="free-item reveal">
@@ -209,30 +209,56 @@
             </div>
             <a class="btn btn-solid" href="#cotizar">Cotizar mi página</a>
           </div>
-          <h3 class="plans-title">Kuantis Uno, por mes</h3>
+          <div class="plans-head">
+            <h3 class="plans-title">Kuantis Uno</h3>
+            <div class="plan-switch" role="group" aria-label="Forma de pago" hidden>
+              <button type="button" value="month" aria-pressed="true">Mensual</button>
+              <button type="button" value="year" aria-pressed="false">Anual · 2 meses gratis</button>
+            </div>
+          </div>
+          <div class="plan-ask" hidden>
+            <p id="plan-ask">¿Cuántas personas van a usar el sistema?</p>
+            <div role="group" aria-labelledby="plan-ask">
+              <button type="button" value="basic" aria-pressed="false">Solo yo o hasta 3</button>
+              <button type="button" value="pro" aria-pressed="true">De 4 a 11</button>
+              <button type="button" value="business" aria-pressed="false">Más de 11</button>
+            </div>
+            <p role="status">Te sirve <strong>Equipo en Marcha</strong>.</p>
+          </div>
           <div class="plans">
-            <article class="plan reveal">
-              <h3>Gratis</h3>
-              <p class="plan-price">$0<span></span></p>
-              <p class="plan-who">Para mostrarte y recibir pedidos.</p>
-              <ul><li>Página de enlaces y QR</li><li>Menú, pedidos y mesas</li><li>Reservas y chat</li><li>Tarjeta de sellos</li></ul>
-              <a class="btn btn-line" data-free href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Empezar gratis</a>
+            <article class="plan reveal" data-plan-card="business">
+              <p class="plan-size">Más de 11 personas</p>
+              <h3>Operación Grande</h3>
+              <p class="plan-who">Para ti si tienes un equipo grande y quieres que te dejemos el sistema montado.</p>
+              <p class="plan-price" data-month="$199.900" data-year="$1.999.000">$199.900<span>al mes</span></p>
+              <p class="plan-save" data-year="2 meses gratis: equivale a $166.583 al mes.">2 meses gratis pagando el año.</p>
+              <p class="plan-builds">Todo lo de Equipo en Marcha, más:</p>
+              <ul><li>2.000 respuestas de inteligencia artificial al mes</li><li>Personas sin tope</li><li>Te dejamos el sistema montado</li><li>Atención prioritaria</li></ul>
+              <a class="btn btn-line" data-free data-plan="business" href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Probar 14 días gratis</a>
             </article>
-            <article class="plan reveal">
-              <h3>Básico</h3>
-              <p class="plan-price">$69.900<span>al mes</span></p>
-              <p class="plan-who">Para cobrar y agendar desde el sistema.</p>
-              <ul><li>Todo lo del plan Gratis</li><li>Caja y ventas</li><li>Citas en línea</li><li>Sin la marca de Kuantis</li><li>Hasta 5 personas en el equipo</li></ul>
-              <a class="btn btn-line" data-free data-plan=basic href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Probar 14 días</a>
+            <article class="plan plan-main reveal" data-plan-card="pro">
+              <p class="plan-size">Hasta 11 personas<span class="plan-tag">Recomendado</span></p>
+              <h3>Equipo en Marcha</h3>
+              <p class="plan-who">Para ti si ya trabajas con equipo y necesitas atender, vender y cobrar sin desorden.</p>
+              <p class="plan-price" data-month="$99.900" data-year="$999.000">$99.900<span>al mes</span></p>
+              <p class="plan-save" data-year="2 meses gratis: equivale a $83.250 al mes.">2 meses gratis pagando el año.</p>
+              <p class="plan-builds">Todo lo de Para Empezar, más:</p>
+              <ul><li>Mesas y cocina</li><li>Caja, inventario y cuentas de cobro</li><li>Tarjeta de sellos y reseñas de Google</li><li>Tickets de atención y recordatorios</li><li>Visitas a domicilio</li><li>Asistente con inteligencia artificial: 500 respuestas al mes</li><li>Tú y hasta 10 personas más</li></ul>
+              <p class="plan-jump" data-year="Por $200.000 más al año pasas de 3 a 11 personas y sumas caja e inventario.">Por $20.000 más al mes pasas de 3 a 11 personas y sumas caja e inventario.</p>
+              <a class="btn btn-solid" data-free data-plan="pro" href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Probar 14 días gratis</a>
             </article>
-            <article class="plan plan-main reveal">
-              <h3>Pro</h3>
-              <p class="plan-price">$129.900<span>al mes</span></p>
-              <p class="plan-who">Para llevar todo el negocio en un lugar.</p>
-              <ul><li>Todo lo del plan Básico</li><li>Inventario y visitas</li><li>Asistente con inteligencia artificial</li><li>Cuentas de cobro, tickets y recordatorios</li><li>Hasta 10 personas en el equipo</li></ul>
-              <a class="btn btn-solid" data-free data-plan=pro href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Probar 14 días</a>
+            <article class="plan reveal" data-plan-card="basic">
+              <p class="plan-size">Hasta 3 personas</p>
+              <h3>Para Empezar</h3>
+              <p class="plan-who">Para ti si atiendes solo o con poca ayuda y quieres tu página, recibir pedidos o citas y chatear con clientes.</p>
+              <p class="plan-price" data-month="$79.900" data-year="$799.000">$79.900<span>al mes</span></p>
+              <p class="plan-save" data-year="2 meses gratis: equivale a $66.583 al mes.">2 meses gratis pagando el año.</p>
+              <ul><li>Tu página sin la marca de Kuantis, con los botones que quieras</li><li>Catálogo o menú y pedidos</li><li>Reservas y citas en línea</li><li>Chat con tus clientes</li><li>Métricas y QR dinámico</li><li>Tú y hasta 2 personas más</li></ul>
+              <a class="btn btn-line" data-free data-plan="basic" href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Probar 14 días gratis</a>
             </article>
           </div>
+          <p class="plan-free"><strong>¿No sabes cuál?</strong> La prueba de 14 días es con Equipo en Marcha completo, sin tarjeta. Cambias cuando quieras.</p>
+          <p class="plan-free"><strong>TriLink es gratis.</strong> Tu página de enlaces con 3 botones, sin fecha de vencimiento. Lleva nuestra marca y un anuncio de Kuantis. <a data-free href="https://wa.me/573001488001?text=Hola%2C%20quiero%20abrir%20mi%20cuenta%20gratis%20de%20Kuantis%20Uno.">Crear mi TriLink</a></p>
         </div>
       </section>
 
@@ -680,7 +706,7 @@
             </details>
             <details>
               <summary>¿Qué pasa cuando se acaban los 14 días de prueba?</summary>
-              <p class="answer">Tu cuenta pasa al plan Gratis. Tus datos se conservan y no se cobra nada solo.</p>
+              <p class="answer">Eliges un plan o sigues gratis con TriLink, tu página de enlaces. Tus datos se conservan y no se cobra nada solo.</p>
             </details>
             <details>
               <summary>¿Trabajan fuera de Santander?</summary>

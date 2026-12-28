@@ -6,12 +6,59 @@
   const chat = (text) => 'https://wa.me/' + whatsapp + '?text=' + encodeURIComponent(text);
   const $ = (selector, root) => (root || document).querySelector(selector);
 
+  const PLANS = { basic: 'Para Empezar', pro: 'Equipo en Marcha', business: 'Operación Grande' };
+
   /* Con el sistema en internet, los botones de cuenta gratis llevan al registro. Antes, a WhatsApp. */
   document.querySelectorAll('[data-free]').forEach((a) => {
-    const plan = { basic: 'Básico', pro: 'Pro' }[a.dataset.plan];
+    const plan = PLANS[a.dataset.plan];
     a.href = uno ? uno + '/login?mode=register' : chat(plan ? 'Hola, quiero probar 14 días Kuantis Uno. Me interesa el plan ' + plan + '.' : 'Hola, quiero abrir mi cuenta gratis de Kuantis Uno.');
   });
   if (uno) document.querySelectorAll('[data-waiting]').forEach((el) => el.remove());
+
+  /* ---------- Precios por mes o por año ---------- */
+  const plans = $('.plan-switch');
+  if (plans) {
+    const lines = document.querySelectorAll('.plan-save, .plan-jump');
+    lines.forEach((el) => { el.dataset.month = el.textContent; });
+    plans.addEventListener('click', (e) => {
+      const period = e.target.value;
+      if (!period) return;
+      plans.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.value === period)));
+      document.querySelectorAll('.plan-price').forEach((el) => {
+        el.firstChild.textContent = el.dataset[period];
+        el.lastChild.textContent = period === 'year' ? 'al año' : 'al mes';
+      });
+      lines.forEach((el) => { el.textContent = el.dataset[period]; });
+    });
+    plans.hidden = false;
+
+    /* La respuesta señala el plan que sirve. */
+    const ask = $('.plan-ask');
+    ask.addEventListener('click', (e) => {
+      const id = e.target.value;
+      if (!id) return;
+      ask.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.value === id)));
+      $('strong', ask).textContent = PLANS[id];
+      document.querySelectorAll('[data-plan-card]').forEach((card) => {
+        const mine = card.dataset.planCard === id;
+        card.classList.toggle('plan-main', mine);
+        $('.btn', card).classList.toggle('btn-solid', mine);
+        $('.btn', card).classList.toggle('btn-line', !mine);
+      });
+    });
+    ask.hidden = false;
+
+    /* El chat flotante tapaba los botones: se esconde mientras se ven los planes, salvo que esté abierto. */
+    const chatApi = window.Tawk_API = window.Tawk_API || {};
+    let choosing = false;
+    const place = () => {
+      if (!chatApi.hideWidget || (choosing && chatApi.isChatMaximized && chatApi.isChatMaximized())) return;
+      chatApi[choosing ? 'hideWidget' : 'showWidget']();
+    };
+    const loaded = chatApi.onLoad;
+    chatApi.onLoad = function () { if (loaded) loaded.apply(this, arguments); place(); };
+    new IntersectionObserver(([entry]) => { choosing = entry.isIntersecting; place(); }).observe($('.plans'));
+  }
 
   /* ---------- Ejemplo por negocio ---------- */
   const TYPES = {
@@ -59,9 +106,7 @@
     const modules = Object.keys(MODULES).filter((k) => needs.includes(k)).map((k) => MODULES[k][type] || MODULES[k].any);
     const wantsPage = site !== 'yes' || needs.includes('found');
     /* Lo que trae cada plan sale de los planes de Kuantis Uno. */
-    const pro = needs.includes('cash') || needs.includes('answer');
-    const basic = needs.includes('book') && !['restaurant', 'hotel'].includes(type);
-    const plan = pro ? 'Pro' : basic ? 'Básico' : 'Gratis';
+    const plan = needs.includes('cash') || needs.includes('answer') ? PLANS.pro : PLANS.basic;
     if (needs.length === 1 && needs[0] === 'custom') return { title: 'Un sistema a medida', text: 'Empecemos por una conversación de 10 a 30 minutos para entender el proceso y decirte qué tiene sentido construir.', interest: 'custom' };
     if (!modules.length) return wantsPage
       ? { title: 'Una página web', text: (site === 'old' ? 'Renovamos la que tienes. ' : '') + 'Mientras la hacemos, puedes usar gratis tu página de enlaces con QR.', interest: 'website' }
@@ -69,7 +114,7 @@
     const list = modules.length > 1 ? modules.slice(0, -1).join(', ') + ' y ' + modules.at(-1) : modules[0];
     return {
       title: wantsPage ? 'Página web más plan ' + plan : 'Kuantis Uno, plan ' + plan,
-      text: 'Con ' + list + '. ' + (plan === 'Gratis' ? 'Lo que necesitas ya viene en el plan Gratis.' : 'Puedes probarlo 14 días antes de pagar.') + (needs.includes('custom') ? ' Lo que sea propio de tu empresa lo revisamos aparte.' : ''),
+      text: 'Con ' + list + '. ' + 'Puedes probarlo 14 días antes de pagar.' + (needs.includes('custom') ? ' Lo que sea propio de tu empresa lo revisamos aparte.' : ''),
       interest: wantsPage ? 'both' : 'system'
     };
   }
