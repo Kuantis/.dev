@@ -1,0 +1,9 @@
+# Lo que no debe llegar al servidor web: el historial de git (trae la dirección con que se clonó) y los papeles internos.
+.git
+.gitignore
+.dockerignore
+Dockerfile*
+docs
+skills-lock.json
+*.md
+.env*
