@@ -35,8 +35,8 @@
 .included { margin-top: 40px; }
 .included h3 { font-size: 1.15rem; }
 .included ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px 32px; margin: 18px 0 0; padding: 0; list-style: none; }
-.included li, .plan li { position: relative; padding-left: 28px; }
-.included li::before, .plan li::before { content: ''; position: absolute; left: 2px; top: 0.42em; width: 12px; height: 6px; border: solid var(--accent); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.included li, .plan li, .plan-all li { position: relative; padding-left: 28px; }
+.included li::before, .plan li::before, .plan-all li::before { content: ''; position: absolute; left: 2px; top: 0.42em; width: 12px; height: 6px; border: solid var(--accent); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
 
 /* Módulos */
 .jobs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 32px; }
@@ -88,6 +88,10 @@
 .plan-ask strong { color: var(--fg); }
 .plan ul { margin: 22px 0 28px; padding: 0; list-style: none; display: grid; gap: 10px; }
 .plan .btn { margin-top: auto; }
+.plan-all { margin-top: 24px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); }
+.plan-all h3 { font-size: 1.2rem; }
+.plan-all > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 10px 28px; margin-top: 18px; }
+.plan-all ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; align-content: start; }
 
 /* Cotizar */
 .quote { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(36px, 6vw, 88px); align-items: start; }
